@@ -39,5 +39,4 @@ python3 -m http.server
 ## 專案結構
 
 - `index.html` — 進入頁面，載入 React／Tailwind 與下方腳本
-- `app-hifi/` — 高保真原型原始碼（UI 元件、各功能頁面、路由 shell）
-- `screens/`、`styles/`、`題庫測驗網-線框原型.html` — 早期線框原型，保留供參考
+- `app-hifi/` — 原型原始碼（UI 元件、各功能頁面、路由 shell）
