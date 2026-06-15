@@ -1,0 +1,79 @@
+<div class="screen">
+
+  <div class="appbar">
+    <button class="hamburger" aria-label="開啟主選單">☰</button>
+    <a class="logo" data-nav="home" aria-label="題庫測驗網 首頁"><span class="mark" aria-hidden="true">題</span>題庫測驗網</a>
+    <nav class="nav-links" aria-label="主選單">
+      <a data-nav="quiz">測驗</a>
+      <a data-nav="ai-explain">AI詳解</a>
+      <a data-nav="tutor">家教</a>
+      <a data-nav="courses" class="active">課程</a>
+      <a data-nav="marketplace">商城</a>
+      <a data-nav="social">社群</a>
+    </nav>
+    <label class="search"><span aria-hidden="true">🔍</span> 搜尋課程…</label>
+    <div class="acct"><span class="wf-pill tag-gold hide-mobile">◎ 1,250</span><div class="wf-img avatar sm" role="img" aria-label="會員頭像"></div></div>
+  </div>
+
+  <div class="pg-pad">
+    <span class="wf-eyebrow">🎬 微課程商城 · 單元化購買</span>
+    <h1 class="wf-h1" style="margin-top:4px;">只買你需要的那一段</h1>
+
+    <div class="row gap-20 mt-16 rwd-stack">
+
+      <!-- player + unit purchase -->
+      <div class="grow col gap-16">
+        <div class="wf-img" style="height:240px;" role="img" aria-label="課程影片播放器：30 分鐘搞懂 IS-LM 模型，目前鎖定預覽">
+          <div class="col center-x gap-8"><div class="wf-ico" style="margin:0 auto;width:54px;height:54px;font-size:24px;" aria-hidden="true">▶</div><span>影片預覽（前 3 分鐘免費）</span></div>
+        </div>
+
+        <article class="wf-card" data-a11y="影片播放器需具：鍵盤可操作的播放/暫停/進度、字幕（CC）切換、播放速度，並提供逐字稿連結">
+          <div class="row between center wrap gap-8">
+            <h2 class="wf-h2" style="margin:0;">30 分鐘搞懂 IS-LM 模型</h2>
+            <span class="wf-pill tag-premium">150 元</span>
+          </div>
+          <div class="row center gap-8 mt-8"><div class="wf-img avatar sm" role="img" aria-label="講師頭像"></div><span class="tiny muted">林老師 · 高考經濟</span><span class="wf-chip tag-gold">★ 4.9</span></div>
+          <div class="row gap-6 mt-12 wrap"><span class="wf-chip">🔠 中文字幕</span><span class="wf-chip">📄 逐字稿</span><span class="wf-chip">⚡ 1.5x 變速</span></div>
+        </article>
+
+        <!-- unit list -->
+        <article class="wf-card">
+          <h3 class="wf-h3">課程單元 · 可單買 / 組合 / 整套</h3>
+          <ul class="col" style="list-style:none;padding:0;margin:8px 0 0;">
+            <li class="wf-row-item"><span class="wf-ico" style="background:var(--premium);color:#fff;width:30px;height:30px;font-size:13px;" aria-hidden="true">✓</span><div class="grow tiny"><strong>1. IS 曲線推導</strong><div class="muted">8:20 · 已購買</div></div><span class="wf-chip tag-premium">可觀看</span></li>
+            <li class="wf-row-item"><span class="wf-ico" style="width:30px;height:30px;font-size:13px;" aria-hidden="true">🔒</span><div class="grow tiny"><strong>2. LM 曲線推導</strong><div class="muted">9:05</div></div><button class="wf-btn ghost sm" data-nav="cart">＋ 50 元</button></li>
+            <li class="wf-row-item" style="border-bottom:none;"><span class="wf-ico" style="width:30px;height:30px;font-size:13px;" aria-hidden="true">🔒</span><div class="grow tiny"><strong>3. 政策分析應用</strong><div class="muted">12:30</div></div><button class="wf-btn ghost sm" data-nav="cart">＋ 80 元</button></li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- buy box -->
+      <aside style="flex:0 0 280px;" class="col gap-16" aria-label="購買選項">
+        <div class="wf-card">
+          <h3 class="wf-h3">購買方式</h3>
+          <div class="col gap-8 mt-8" role="radiogroup" aria-label="購買方案">
+            <button class="wf-card row between center" style="box-shadow:none;cursor:pointer;border-color:var(--brand-ink);background:var(--tint-brand);" data-a11y="方案選項：選取狀態以邊框＋勾號＋aria-checked 表達，並非僅用背景色區分"><span class="tiny"><strong>整套課程</strong><div class="muted">3 單元全包</div></span><strong>150 元</strong></button>
+            <button class="wf-card row between center" style="box-shadow:none;cursor:pointer;"><span class="tiny"><strong>單元組合</strong><div class="muted">自選章節</div></span><strong>130 元</strong></button>
+            <button class="wf-card row between center" style="box-shadow:none;cursor:pointer;"><span class="tiny"><strong>單一單元</strong><div class="muted">只買第 2 章</div></span><strong>50 元</strong></button>
+          </div>
+          <button class="wf-btn primary block mt-16" data-nav="cart">加入購物車</button>
+          <button class="wf-btn premium block mt-8">立即購買</button>
+          <p class="tiny muted center-x mt-8">購買後解鎖影片、講義、題庫與 AI 學習建議</p>
+        </div>
+
+        <div class="wf-card" style="background:var(--tint-ai);border-color:var(--ai-ink);">
+          <strong>🤖 學完這題自動推</strong>
+          <p class="tiny muted" style="margin:6px 0 0;">系統依你的錯題，把這支影片接在詳解下方銷售。</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <nav class="tabbar" aria-label="底部導覽">
+    <a class="tab" data-nav="home"><span class="gl" aria-hidden="true">🏠</span>首頁</a>
+    <a class="tab" data-nav="quiz"><span class="gl" aria-hidden="true">✏️</span>測驗</a>
+    <a class="tab active" data-nav="courses"><span class="gl" aria-hidden="true">🎬</span>課程</a>
+    <a class="tab" data-nav="social"><span class="gl" aria-hidden="true">⚔️</span>社群</a>
+    <a class="tab" data-nav="cart"><span class="gl" aria-hidden="true">🛒</span>購物車</a>
+  </nav>
+</div>

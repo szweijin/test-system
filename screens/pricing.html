@@ -1,0 +1,112 @@
+<div class="screen">
+
+  <div class="appbar">
+    <button class="hamburger" aria-label="開啟主選單">☰</button>
+    <a class="logo" data-nav="home" aria-label="題庫測驗網 首頁"><span class="mark" aria-hidden="true">題</span>題庫測驗網</a>
+    <nav class="nav-links" aria-label="主選單">
+      <a data-nav="quiz">測驗</a>
+      <a data-nav="ai-explain">AI詳解</a>
+      <a data-nav="tutor">家教</a>
+      <a data-nav="courses">課程</a>
+      <a data-nav="marketplace">商城</a>
+      <a data-nav="social">社群</a>
+    </nav>
+    <label class="search"><span aria-hidden="true">🔍</span> 搜尋…</label>
+    <div class="acct"><span class="wf-pill tag-gold hide-mobile">◎ 1,250</span><div class="wf-img avatar sm" role="img" aria-label="會員頭像"></div></div>
+  </div>
+
+  <div class="pg-pad">
+    <div class="center-x">
+      <span class="wf-eyebrow">💎 訂閱與付費方案</span>
+      <h1 class="wf-h1" style="margin-top:4px;">免費開始，需要時再升級</h1>
+      <div class="row gap-6 mt-12" style="justify-content:center;" role="group" aria-label="計費週期" data-a11y="計費切換：月繳/年繳以分段按鈕呈現，選取以 aria-pressed＋邊框標示，省 20% 標籤為文字而非僅色塊">
+        <button class="wf-pill tag-brand">月繳</button>
+        <button class="wf-pill">年繳 <span class="wf-chip tag-premium" style="font-size:10px;margin-left:4px;">省20%</span></button>
+      </div>
+    </div>
+
+    <!-- pricing cards -->
+    <div class="wf-grid g4 mt-24" style="align-items:stretch;">
+
+      <article class="wf-card col" style="gap:0;">
+        <h3 class="wf-h3">免費</h3>
+        <div class="row center gap-4 mt-4"><strong style="font-size:26px;">NT$0</strong></div>
+        <p class="tiny muted" style="margin:6px 0 12px;">基本練習</p>
+        <hr class="wf-hr" style="margin:0 0 12px;">
+        <ul class="col gap-8 tiny grow" style="list-style:none;padding:0;margin:0;">
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 題目與基礎答案</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 少量 AI 詳解</li>
+          <li class="row gap-6 muted"><span aria-hidden="true">✕</span> 測驗花費 Y 幣</li>
+          <li class="row gap-6 muted"><span aria-hidden="true">✕</span> 無法看販售中詳解</li>
+        </ul>
+        <button class="wf-btn ghost block mt-16">目前方案</button>
+      </article>
+
+      <article class="wf-card col" style="gap:0;border-color:var(--brand-ink);border-width:3px;position:relative;" data-a11y="推薦方案：以文字徽章「最熱門」＋加粗邊框標示，不單靠顏色；卡片仍為標準可聚焦結構">
+        <span class="wf-pill tag-brand" style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);">最熱門</span>
+        <h3 class="wf-h3">VIP 會員</h3>
+        <div class="row center gap-4 mt-4"><strong style="font-size:26px;">NT$140</strong><span class="tiny muted">/30天</span></div>
+        <p class="tiny muted" style="margin:6px 0 12px;">進階測驗 + 數據分析</p>
+        <hr class="wf-hr" style="margin:0 0 12px;">
+        <ul class="col gap-8 tiny grow" style="list-style:none;padding:0;margin:0;">
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 免花費 Y 幣</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 進階測驗設定</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 個人數據 / 弱點分析</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 錯題本 + 相似題推薦</li>
+        </ul>
+        <button class="wf-btn primary block mt-16" data-nav="cart">升級 VIP</button>
+      </article>
+
+      <article class="wf-card col" style="gap:0;border-color:var(--ai-ink);">
+        <h3 class="wf-h3">詳解卡</h3>
+        <div class="row center gap-4 mt-4"><strong style="font-size:26px;">NT$300</strong><span class="tiny muted">/30天</span></div>
+        <p class="tiny muted" style="margin:6px 0 12px;">期限內看 AI 最佳詳解</p>
+        <hr class="wf-hr" style="margin:0 0 12px;">
+        <ul class="col gap-8 tiny grow" style="list-style:none;padding:0;margin:0;">
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 觀看已解鎖詳解</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> AI 步驟導圖</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 課程與筆記</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 申論題 AI 預評分</li>
+        </ul>
+        <button class="wf-btn ai block mt-16" data-nav="cart">購買詳解卡</button>
+      </article>
+
+      <article class="wf-card col" style="gap:0;border-color:var(--gold);">
+        <h3 class="wf-h3">鑽石儲值</h3>
+        <div class="row center gap-4 mt-4"><strong style="font-size:26px;">NT$140</strong><span class="tiny muted">/1000顆</span></div>
+        <p class="tiny muted" style="margin:6px 0 12px;">永久購買單篇內容</p>
+        <hr class="wf-hr" style="margin:0 0 12px;">
+        <ul class="col gap-8 tiny grow" style="list-style:none;padding:0;margin:0;">
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 永久買單篇詳解</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 解鎖主題課程</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 購買筆記本</li>
+          <li class="row gap-6"><span aria-hidden="true">✓</span> 即時家教扣抵</li>
+        </ul>
+        <button class="wf-btn block mt-16" data-nav="cart">儲值鑽石</button>
+      </article>
+    </div>
+
+    <!-- comparison hint + earn -->
+    <div class="wf-card row center gap-16 mt-24 wrap" style="background:var(--tint-premium);border-color:var(--premium-ink);">
+      <div class="wf-ico" aria-hidden="true">💰</div>
+      <div class="grow"><strong>解題挖礦 · Learn to Earn</strong><p class="tiny muted" style="margin:4px 0 0;max-width:58ch;">撰寫優質詳解、修正答案、錄製短影音可賺平台代幣，折抵方案或直接提現——把消費者變供應者。</p></div>
+      <a class="wf-btn premium sm" data-nav="ai-explain">開始賺代幣</a>
+    </div>
+
+    <!-- FAQ -->
+    <h2 class="wf-h2 mt-24">常見問題</h2>
+    <div class="col gap-8 mt-12">
+      <details class="wf-card" data-a11y="FAQ 手風琴：原生 <details>/<summary>，鍵盤可展開、報讀器朗讀展開狀態，焦點環清楚"><summary style="cursor:pointer;font-weight:700;">可以隨時取消訂閱嗎？</summary><p class="tiny muted mt-8" style="margin-bottom:0;">可以，到期前皆可取消，期限內仍享權益。</p></details>
+      <details class="wf-card"><summary style="cursor:pointer;font-weight:700;">VIP 和詳解卡可以一起用嗎？</summary><p class="tiny muted mt-8" style="margin-bottom:0;">可以疊加，VIP 管測驗權限，詳解卡管 AI 詳解觀看。</p></details>
+      <details class="wf-card"><summary style="cursor:pointer;font-weight:700;">暫停 / 轉讓服務怎麼運作？</summary><p class="tiny muted mt-8" style="margin-bottom:0;">未使用天數可暫停或轉讓給其他摩友，於摩天商城操作。</p></details>
+    </div>
+  </div>
+
+  <nav class="tabbar" aria-label="底部導覽">
+    <a class="tab" data-nav="home"><span class="gl" aria-hidden="true">🏠</span>首頁</a>
+    <a class="tab" data-nav="quiz"><span class="gl" aria-hidden="true">✏️</span>測驗</a>
+    <a class="tab" data-nav="ai-explain"><span class="gl" aria-hidden="true">🤖</span>AI</a>
+    <a class="tab active" data-nav="pricing"><span class="gl" aria-hidden="true">💎</span>方案</a>
+    <a class="tab" data-nav="cart"><span class="gl" aria-hidden="true">🛒</span>購物車</a>
+  </nav>
+</div>

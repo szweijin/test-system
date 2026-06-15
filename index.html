@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="題庫測驗網：線上測驗、AI 詳解、家教媒合、微課程與二手書商城">
+<title>題庫測驗網</title>
+
+<!-- import map binds esm.sh react-icons to our UMD React instance -->
+<script type="importmap">
+{
+  "imports": {
+    "react": "./app-hifi/react-shim.js",
+    "react/jsx-runtime": "./app-hifi/jsx-runtime-shim.js"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- React (UMD, pinned) -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<!-- Tailwind + shadcn token bridge -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          border: 'hsl(var(--border))',
+          input: 'hsl(var(--input))',
+          ring: 'hsl(var(--ring))',
+          background: 'hsl(var(--background))',
+          foreground: 'hsl(var(--foreground))',
+          primary: { DEFAULT: 'hsl(var(--primary))', foreground: 'hsl(var(--primary-foreground))' },
+          secondary: { DEFAULT: 'hsl(var(--secondary))', foreground: 'hsl(var(--secondary-foreground))' },
+          muted: { DEFAULT: 'hsl(var(--muted))', foreground: 'hsl(var(--muted-foreground))' },
+          accent: { DEFAULT: 'hsl(var(--accent))', foreground: 'hsl(var(--accent-foreground))' },
+          destructive: { DEFAULT: 'hsl(var(--destructive))', foreground: 'hsl(var(--destructive-foreground))' },
+          card: { DEFAULT: 'hsl(var(--card))', foreground: 'hsl(var(--card-foreground))' },
+          popover: { DEFAULT: 'hsl(var(--popover))', foreground: 'hsl(var(--popover-foreground))' },
+          sky: { 50:'#f0f9ff',100:'#e0f2fe',200:'#bae6fd',300:'#7dd3fc',400:'#38bdf8',500:'#0ea5e9',600:'#0284c7',700:'#0369a1',800:'#075985',900:'#0c4a6e',950:'#082f49' },
+          amber: { 50:'#fffbeb',100:'#fef3c7',200:'#fde68a',300:'#fcd34d',400:'#fbbf24',500:'#f59e0b',600:'#d97706',700:'#b45309' },
+          emerald: { 50:'#ecfdf5',100:'#d1fae5',500:'#10b981',600:'#059669',700:'#047857' },
+          rose: { 50:'#fff1f2',100:'#ffe4e6',500:'#f43f5e',600:'#e11d48',700:'#be123c' },
+          slate: { 50:'#f8fafc',100:'#f1f5f9',200:'#e2e8f0',300:'#cbd5e1',400:'#94a3b8',500:'#64748b',600:'#475569',700:'#334155',800:'#1e293b',900:'#0f172a',950:'#020617' }
+        },
+        borderRadius: { xl: 'calc(var(--radius) + 4px)', lg: 'var(--radius)', md: 'calc(var(--radius) - 2px)', sm: 'calc(var(--radius) - 4px)' },
+        fontFamily: {
+          sans: ['"Noto Sans TC"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          display: ['Manrope', '"Noto Sans TC"', 'ui-sans-serif', 'sans-serif']
+        },
+        boxShadow: {
+          'card': '0 1px 2px 0 rgb(15 23 42 / 0.04), 0 1px 3px 0 rgb(15 23 42 / 0.06)',
+          'soft': '0 1px 3px 0 rgb(15 23 42 / 0.06), 0 8px 24px -8px rgb(15 23 42 / 0.10)',
+          'pop': '0 12px 32px -8px rgb(2 132 199 / 0.28)'
+        }
+      }
+    }
+  };
+</script>
+
+<style>
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 200 98% 39%;            /* sky-600 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96.1%;        /* slate-100 */
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215 16% 47%;   /* slate-500 */
+    --accent: 204 94% 94%;             /* sky-100 */
+    --accent-foreground: 200 98% 28%;  /* sky-800 */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;             /* slate-200 */
+    --input: 214 32% 91%;
+    --ring: 199 89% 48%;               /* sky-500 */
+    --radius: 0.7rem;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: '"Noto Sans TC"', ui-sans-serif, system-ui, sans-serif;
+    background: hsl(var(--background));
+    color: hsl(var(--foreground));
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: hsl(var(--primary) / 0.18); }
+
+  .tabnav::-webkit-scrollbar { height: 0; }
+
+  @keyframes fadeUp { from { transform: translateY(10px); } to { transform: none; } }
+  .animate-fadeUp { animation: fadeUp .4s cubic-bezier(.22,.61,.36,1) both; }
+  @media (prefers-reduced-motion: reduce) { .animate-fadeUp { animation: none; } }
+
+  .loading-dot { width: 9px; height: 9px; border-radius: 999px; background: hsl(var(--primary)); animation: bounce 1s infinite; }
+  @keyframes bounce { 0%,80%,100% { transform: scale(.5); opacity:.4; } 40% { transform: scale(1); opacity:1; } }
+</style>
+</head>
+<body>
+  <div id="root">
+    <div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;gap:8px;">
+      <span class="loading-dot"></span>
+      <span class="loading-dot" style="animation-delay:.15s"></span>
+      <span class="loading-dot" style="animation-delay:.3s"></span>
+    </div>
+  </div>
+
+  <!-- Load Heroicons (react-icons/hi2) as progressive enhancement. The app
+       boots immediately with inline Heroicons; if this resolves, icons swap. -->
+  <script type="module">
+    try {
+      const m = await import('https://esm.sh/react-icons@5.4.0/hi2?external=react,react/jsx-runtime');
+      window.Hi2 = m;
+      window.dispatchEvent(new Event('icons-ready'));
+    } catch (e) {
+      console.info('react-icons CDN unavailable — using inline Heroicons set.');
+    }
+  </script>
+
+  <script type="text/babel" data-presets="react" src="app-hifi/ui.jsx"></script>
+  <script type="text/babel" data-presets="react" src="app-hifi/screens-a.jsx"></script>
+  <script type="text/babel" data-presets="react" src="app-hifi/screens-b.jsx"></script>
+  <script type="text/babel" data-presets="react" src="app-hifi/screens-c.jsx"></script>
+  <script type="text/babel" data-presets="react" src="app-hifi/shell.jsx"></script>
+</body>
+</html>

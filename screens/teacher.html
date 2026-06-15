@@ -1,0 +1,104 @@
+<div class="screen">
+
+  <div class="appbar">
+    <button class="hamburger" aria-label="開啟主選單">☰</button>
+    <a class="logo" data-nav="home" aria-label="題庫測驗網 首頁"><span class="mark" aria-hidden="true">題</span>題庫測驗網</a>
+    <nav class="nav-links" aria-label="主選單">
+      <a data-nav="quiz">測驗</a>
+      <a data-nav="ai-explain">AI詳解</a>
+      <a data-nav="tutor">家教</a>
+      <a data-nav="courses">課程</a>
+      <a data-nav="marketplace">商城</a>
+      <a data-nav="social">社群</a>
+    </nav>
+    <label class="search"><span aria-hidden="true">🔍</span> 搜尋老師…</label>
+    <div class="acct"><span class="wf-pill tag-gold hide-mobile">◎ 1,250</span><div class="wf-img avatar sm" role="img" aria-label="會員頭像"></div></div>
+  </div>
+
+  <div class="pg-pad">
+    <div class="row gap-20 rwd-stack">
+
+      <!-- profile card -->
+      <div class="grow col gap-16">
+        <article class="wf-card">
+          <div class="row gap-16 center wrap">
+            <div class="wf-img avatar lg" role="img" aria-label="王老師 頭像"></div>
+            <div class="grow">
+              <div class="row center gap-8 wrap"><h1 class="wf-h1" style="margin:0;">王老師</h1><span class="wf-pill tag-brand">藍勾認證 ✓</span></div>
+              <p class="muted" style="margin:4px 0 0;">民法 · 高考榜首 · 逐題拆解解題流程</p>
+              <div class="row gap-6 mt-8 wrap"><span class="wf-chip tag-gold">★ 4.9（128 評）</span><span class="wf-chip">解題 2,304</span><span class="wf-chip">完課率 96%</span></div>
+            </div>
+            <div class="col gap-8" style="flex:0 0 auto;">
+              <button class="wf-btn primary" data-nav="tutor">⚡ 即時呼叫</button>
+              <button class="wf-btn ghost sm" data-a11y="訂閱按鈕：切換狀態（已訂閱/訂閱）以文字＋aria-pressed 表達，非僅顏色變化">＋ 訂閱粉絲</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- teacher score breakdown -->
+        <article class="wf-card" data-a11y="評分組成：每個維度以「標籤 + 百分比 + 長條」三重編碼，色盲使用者也能讀懂佔比">
+          <h3 class="wf-h3">📊 教師評分組成（Teacher Score）</h3>
+          <div class="col gap-10 mt-12">
+            <div><div class="row between tiny"><span>解題品質</span><strong>35%</strong></div><div class="wf-box" style="height:12px;padding:2px;margin-top:4px;"><div style="width:35%;height:100%;background:var(--brand);"></div></div></div>
+            <div><div class="row between tiny"><span>學生評價</span><strong>25%</strong></div><div class="wf-box" style="height:12px;padding:2px;margin-top:4px;"><div style="width:25%;height:100%;background:var(--ai);"></div></div></div>
+            <div><div class="row between tiny"><span>AI 正確率</span><strong>20%</strong></div><div class="wf-box" style="height:12px;padding:2px;margin-top:4px;"><div style="width:20%;height:100%;background:var(--premium);"></div></div></div>
+            <div><div class="row between tiny"><span>接案完成率</span><strong>10%</strong></div><div class="wf-box" style="height:12px;padding:2px;margin-top:4px;"><div style="width:10%;height:100%;background:var(--gold);"></div></div></div>
+            <div><div class="row between tiny"><span>回覆速度</span><strong>10%</strong></div><div class="wf-box" style="height:12px;padding:2px;margin-top:4px;"><div style="width:10%;height:100%;background:var(--ink-soft);"></div></div></div>
+          </div>
+        </article>
+
+        <!-- micro courses by this teacher -->
+        <div class="row between center"><h3 class="wf-h3" style="margin:0;">王老師的微課程</h3><a class="wf-btn ghost sm" data-nav="courses">全部 →</a></div>
+        <div class="wf-grid g3">
+          <a class="wf-card" data-nav="courses"><div class="wf-img" style="height:80px;" role="img" aria-label="課程縮圖">▶</div><strong class="tiny" style="display:block;margin-top:8px;">無權代理速成</strong><span class="wf-pill tag-premium" style="margin-top:6px;">150 元</span></a>
+          <a class="wf-card" data-nav="courses"><div class="wf-img" style="height:80px;" role="img" aria-label="課程縮圖">▶</div><strong class="tiny" style="display:block;margin-top:8px;">物權變動圖解</strong><span class="wf-pill tag-premium" style="margin-top:6px;">200 元</span></a>
+          <a class="wf-card hide-mobile" data-nav="courses"><div class="wf-img" style="height:80px;" role="img" aria-label="課程縮圖">▶</div><strong class="tiny" style="display:block;margin-top:8px;">考前申論衝刺</strong><span class="wf-pill tag-premium" style="margin-top:6px;">300 元</span></a>
+        </div>
+      </div>
+
+      <!-- leaderboard rail -->
+      <aside style="flex:0 0 300px;" aria-label="師資戰力榜">
+        <div class="wf-card">
+          <div class="row between center"><h3 class="wf-h3" style="margin:0;">🏆 師資戰力榜</h3><span class="wf-chip">民法</span></div>
+          <p class="tiny muted" style="margin:6px 0 12px;">Exposure ＝ 評分×70% + 活躍×20% + 新師扶持×10%</p>
+          <ol class="col" style="list-style:none;padding:0;margin:0;">
+            <li class="wf-row-item" data-a11y="排行榜：名次以數字呈現於 <ol>，報讀器朗讀順序明確；目前老師列以邊框＋文字「你在看」標示，非僅底色">
+              <strong class="sketch-num" style="font-size:18px;color:var(--gold);width:22px;">1</strong>
+              <div class="wf-img avatar sm" role="img" aria-label="頭像"></div>
+              <div class="grow tiny"><strong>陳大法</strong><div class="muted">★ 4.95</div></div>
+            </li>
+            <li class="wf-row-item">
+              <strong class="sketch-num" style="font-size:18px;color:var(--ink-soft);width:22px;">2</strong>
+              <div class="wf-img avatar sm" role="img" aria-label="頭像"></div>
+              <div class="grow tiny"><strong>李律師</strong><div class="muted">★ 4.92</div></div>
+            </li>
+            <li class="wf-row-item" style="border:2px solid var(--brand-ink);border-radius:var(--r-sm);background:var(--tint-brand);">
+              <strong class="sketch-num" style="font-size:18px;color:var(--brand-ink);width:22px;">3</strong>
+              <div class="wf-img avatar sm" role="img" aria-label="頭像"></div>
+              <div class="grow tiny"><strong>王老師</strong><span class="wf-chip tag-brand" style="font-size:10px;">你在看</span></div>
+            </li>
+            <li class="wf-row-item" style="border-bottom:none;">
+              <strong class="sketch-num" style="font-size:18px;color:var(--ink-soft);width:22px;">4</strong>
+              <div class="wf-img avatar sm" role="img" aria-label="頭像"></div>
+              <div class="grow tiny"><strong>新進老師</strong><span class="wf-chip tag-ai" style="font-size:10px;">扶持中</span></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="wf-card mt-16" style="background:var(--tint-ai);border-color:var(--ai-ink);">
+          <strong>名師孵化器</strong>
+          <p class="tiny muted" style="margin:6px 0 12px;">前 6 個月零抽成 · AI 剪輯與流量扶持</p>
+          <button class="wf-btn ai block">申請成為老師</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <nav class="tabbar" aria-label="底部導覽">
+    <a class="tab" data-nav="home"><span class="gl" aria-hidden="true">🏠</span>首頁</a>
+    <a class="tab" data-nav="quiz"><span class="gl" aria-hidden="true">✏️</span>測驗</a>
+    <a class="tab" data-nav="tutor"><span class="gl" aria-hidden="true">⚡</span>家教</a>
+    <a class="tab active" data-nav="teacher"><span class="gl" aria-hidden="true">🏆</span>戰力榜</a>
+    <a class="tab" data-nav="cart"><span class="gl" aria-hidden="true">🛒</span>購物車</a>
+  </nav>
+</div>

@@ -1,0 +1,101 @@
+<div class="screen">
+
+  <div class="appbar">
+    <button class="hamburger" aria-label="開啟主選單">☰</button>
+    <a class="logo" data-nav="home" aria-label="題庫測驗網 首頁"><span class="mark" aria-hidden="true">題</span>題庫測驗網</a>
+    <nav class="nav-links" aria-label="主選單">
+      <a data-nav="quiz">測驗</a>
+      <a data-nav="ai-explain">AI詳解</a>
+      <a data-nav="tutor">家教</a>
+      <a data-nav="courses">課程</a>
+      <a data-nav="marketplace">商城</a>
+      <a data-nav="social">社群</a>
+    </nav>
+    <label class="search"><span aria-hidden="true">🔍</span> 搜尋…</label>
+    <div class="acct"><span class="wf-pill tag-gold hide-mobile">◎ 1,250</span><div class="wf-img avatar sm" role="img" aria-label="會員頭像"></div></div>
+  </div>
+
+  <div class="pg-pad">
+    <h1 class="wf-h1">購物車</h1>
+
+    <!-- checkout steps -->
+    <ol class="row gap-8 mt-8 wrap" style="list-style:none;padding:0;margin:0;" aria-label="結帳步驟" data-a11y="結帳進度：以 <ol> 標示三步驟，目前步驟用 aria-current=step＋邊框，完成步驟有勾號文字，不只靠顏色">
+      <li class="wf-pill tag-brand">1 · 確認商品</li>
+      <li class="wf-pill">2 · 付款</li>
+      <li class="wf-pill">3 · 完成</li>
+    </ol>
+
+    <div class="row gap-20 mt-16 rwd-stack">
+
+      <!-- items -->
+      <div class="grow col gap-12">
+
+        <article class="wf-card row center gap-12" data-a11y="商品列：數量增減按鈕為 44px 觸控目標、有 aria-label（增加/減少數量），移除為獨立可聚焦按鈕">
+          <div class="wf-img" style="width:64px;height:64px;flex:0 0 auto;" role="img" aria-label="課程縮圖">▶</div>
+          <div class="grow"><strong class="tiny">30 分鐘搞懂 IS-LM 模型</strong><div class="tiny muted">林老師 · 整套課程</div><span class="wf-chip tag-ai mt-4">數位課程</span></div>
+          <div class="col gap-6" style="align-items:flex-end;">
+            <strong>NT$150</strong>
+            <button class="wf-btn ghost sm" aria-label="移除 IS-LM 課程">移除</button>
+          </div>
+        </article>
+
+        <article class="wf-card row center gap-12">
+          <div class="wf-img" style="width:64px;height:64px;flex:0 0 auto;" role="img" aria-label="商品圖">書</div>
+          <div class="grow"><strong class="tiny">民法總則大意（二手 9 成新）</strong><div class="tiny muted">含手寫筆記 · 信託保障</div></div>
+          <div class="col gap-6" style="align-items:flex-end;">
+            <div class="row center gap-6"><button class="wf-btn ghost sm" style="min-height:36px;padding:6px 11px;" aria-label="減少數量">−</button><span class="tiny" aria-label="數量 1">1</span><button class="wf-btn ghost sm" style="min-height:36px;padding:6px 11px;" aria-label="增加數量">＋</button></div>
+            <strong>NT$180</strong>
+          </div>
+        </article>
+
+        <article class="wf-card row center gap-12">
+          <div class="wf-img avatar md" style="flex:0 0 auto;" role="img" aria-label="VIP 圖示"></div>
+          <div class="grow"><strong class="tiny">VIP 會員 · 30 天</strong><div class="tiny muted">進階測驗 + 數據分析</div></div>
+          <div class="col gap-6" style="align-items:flex-end;">
+            <strong>NT$140</strong>
+            <button class="wf-btn ghost sm" aria-label="移除 VIP 會員">移除</button>
+          </div>
+        </article>
+
+        <!-- recommend add-on -->
+        <div class="wf-card row between center wrap gap-12" style="background:var(--tint-ai);border-color:var(--ai-ink);">
+          <div class="row center gap-12"><div class="wf-ico" aria-hidden="true">🤖</div><div><strong class="tiny">常一起購買</strong><div class="tiny muted">詳解卡 30 天 — 看完 AI 神級詳解</div></div></div>
+          <button class="wf-btn ai sm">＋ NT$300</button>
+        </div>
+      </div>
+
+      <!-- summary -->
+      <aside style="flex:0 0 300px;" aria-label="訂單摘要">
+        <div class="wf-card">
+          <h3 class="wf-h3">訂單摘要</h3>
+          <div class="col gap-8 mt-12 tiny">
+            <div class="row between"><span class="muted">小計</span><span>NT$470</span></div>
+            <div class="row between"><span class="muted">鑽石折抵</span><span style="color:var(--premium-ink);">−NT$70</span></div>
+            <div class="row between"><span class="muted">優惠碼</span><span class="wf-chip">輸入</span></div>
+            <hr class="wf-hr" style="margin:8px 0;">
+            <div class="row between"><strong>應付金額</strong><strong style="font-size:18px;">NT$400</strong></div>
+          </div>
+
+          <h3 class="wf-h3 mt-16">付款方式</h3>
+          <div class="col gap-8 mt-8" role="radiogroup" aria-label="付款方式" data-a11y="付款選項：role=radio，鍵盤方向鍵選擇，選取以勾號＋邊框＋aria-checked，圖示均有文字標籤">
+            <button class="wf-card row center gap-8" style="box-shadow:none;border-color:var(--brand-ink);background:var(--tint-brand);"><span class="wf-ico" style="width:28px;height:28px;font-size:13px;background:var(--brand);color:#fff;" aria-hidden="true">✓</span><span class="grow tiny" style="text-align:left;">信用卡</span></button>
+            <button class="wf-card row center gap-8" style="box-shadow:none;"><span class="wf-ico" style="width:28px;height:28px;font-size:13px;" aria-hidden="true">▢</span><span class="grow tiny" style="text-align:left;">LINE Pay</span></button>
+            <button class="wf-card row center gap-8" style="box-shadow:none;"><span class="wf-ico" style="width:28px;height:28px;font-size:13px;" aria-hidden="true">◎</span><span class="grow tiny" style="text-align:left;">鑽石餘額（1,250）</span></button>
+          </div>
+
+          <button class="wf-btn premium block mt-16">前往結帳 →</button>
+          <div class="row center gap-6 mt-12 tiny muted" style="justify-content:center;"><span aria-hidden="true">🔒</span> 價金信託 · 安全加密交易</div>
+          <a class="wf-btn ghost block mt-8" data-nav="marketplace">← 繼續逛商城</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <nav class="tabbar" aria-label="底部導覽">
+    <a class="tab" data-nav="home"><span class="gl" aria-hidden="true">🏠</span>首頁</a>
+    <a class="tab" data-nav="quiz"><span class="gl" aria-hidden="true">✏️</span>測驗</a>
+    <a class="tab" data-nav="ai-explain"><span class="gl" aria-hidden="true">🤖</span>AI</a>
+    <a class="tab" data-nav="social"><span class="gl" aria-hidden="true">⚔️</span>社群</a>
+    <a class="tab active" data-nav="cart"><span class="gl" aria-hidden="true">🛒</span>購物車</a>
+  </nav>
+</div>

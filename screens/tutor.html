@@ -1,0 +1,101 @@
+<div class="screen">
+
+  <div class="appbar">
+    <button class="hamburger" aria-label="開啟主選單">☰</button>
+    <a class="logo" data-nav="home" aria-label="題庫測驗網 首頁"><span class="mark" aria-hidden="true">題</span>題庫測驗網</a>
+    <nav class="nav-links" aria-label="主選單">
+      <a data-nav="quiz">測驗</a>
+      <a data-nav="ai-explain">AI詳解</a>
+      <a data-nav="tutor" class="active">家教</a>
+      <a data-nav="courses">課程</a>
+      <a data-nav="marketplace">商城</a>
+      <a data-nav="social">社群</a>
+    </nav>
+    <label class="search"><span aria-hidden="true">🔍</span> 搜尋…</label>
+    <div class="acct"><span class="wf-pill tag-gold hide-mobile">◎ 1,250</span><div class="wf-img avatar sm" role="img" aria-label="會員頭像"></div></div>
+  </div>
+
+  <div class="pg-pad">
+    <span class="wf-eyebrow">⚡ 即時家教媒合 · 教育界 Uber</span>
+    <h1 class="wf-h1" style="margin-top:4px;">卡關了？秒級媒合線上認證老師</h1>
+
+    <!-- live matching banner -->
+    <div class="wf-card row center between wrap gap-12 mt-12" style="background:var(--tint-brand);border-color:var(--brand-ink);" role="status" aria-live="polite" data-a11y="即時狀態：媒合進度以 aria-live=polite 通知，狀態變化會被報讀，動畫尊重 prefers-reduced-motion">
+      <div class="row center gap-12"><div class="wf-ico" aria-hidden="true">⚡</div><div><strong>正在為「民法 · 無權代理」媒合老師…</strong><div class="tiny muted">已找到 3 位線上、評分 ≥ 4.5 的認證老師</div></div></div>
+      <button class="wf-btn ghost sm">取消</button>
+    </div>
+
+    <!-- need form -->
+    <div class="wf-grid g3 mt-16">
+      <label class="wf-card"><strong class="tiny">科目 / 題目</strong><div class="wf-box wf-soft mt-8" style="padding:10px;">民法 · 第 8 題</div></label>
+      <label class="wf-card"><strong class="tiny">計費方式</strong>
+        <div class="row gap-6 mt-8"><span class="wf-chip tag-brand">按題 30 元</span><span class="wf-chip">按時 10/分</span></div>
+      </label>
+      <label class="wf-card"><strong class="tiny">偏好</strong>
+        <div class="row gap-6 mt-8 wrap"><span class="wf-chip">白板</span><span class="wf-chip">語音</span></div>
+      </label>
+    </div>
+
+    <!-- recommended top 3 -->
+    <div class="row between center mt-24"><h2 class="wf-h2" style="margin:0;">系統推薦前三名</h2><span class="tiny muted">依題庫貢獻 + 評分排序</span></div>
+    <div class="wf-grid g3 mt-12">
+
+      <article class="wf-card" data-a11y="老師卡片：評分以「★ 4.9（128 則）」文字呈現，星級非唯一資訊來源；整卡為可聚焦連結">
+        <div class="row center gap-12">
+          <div class="wf-img avatar md" role="img" aria-label="王老師 頭像"></div>
+          <div class="grow"><h3 class="wf-h3" style="margin:0;">王老師</h3><span class="tiny muted">民法 · 高考上榜</span></div>
+          <span class="wf-pill tag-premium" style="font-size:11px;">線上</span>
+        </div>
+        <div class="row gap-6 mt-12 wrap">
+          <span class="wf-chip tag-gold">★ 4.9</span><span class="wf-chip tag-brand">藍勾認證</span><span class="wf-chip">回覆 &lt;1分</span>
+        </div>
+        <div class="row between center mt-12"><strong>30 元 / 題</strong><button class="wf-btn primary sm">立即呼叫</button></div>
+      </article>
+
+      <article class="wf-card">
+        <div class="row center gap-12">
+          <div class="wf-img avatar md" role="img" aria-label="李老師 頭像"></div>
+          <div class="grow"><h3 class="wf-h3" style="margin:0;">李老師</h3><span class="tiny muted">民法 · 律師</span></div>
+          <span class="wf-pill tag-premium" style="font-size:11px;">線上</span>
+        </div>
+        <div class="row gap-6 mt-12 wrap"><span class="wf-chip tag-gold">★ 4.8</span><span class="wf-chip">完課 580</span></div>
+        <div class="row between center mt-12"><strong>12 元 / 分</strong><button class="wf-btn primary sm">立即呼叫</button></div>
+      </article>
+
+      <article class="wf-card hide-mobile">
+        <div class="row center gap-12">
+          <div class="wf-img avatar md" role="img" aria-label="陳老師 頭像"></div>
+          <div class="grow"><h3 class="wf-h3" style="margin:0;">陳老師</h3><span class="tiny muted">民法 · 新進扶持</span></div>
+          <span class="wf-pill" style="font-size:11px;border-color:var(--ink-soft);">5分內</span>
+        </div>
+        <div class="row gap-6 mt-12 wrap"><span class="wf-chip tag-ai">新師加成</span><span class="wf-chip">★ 4.7</span></div>
+        <div class="row between center mt-12"><strong>20 元 / 題</strong><button class="wf-btn primary sm">立即呼叫</button></div>
+      </article>
+    </div>
+
+    <!-- trust / escrow -->
+    <div class="wf-card row center gap-16 mt-24 wrap" style="background:var(--tint-premium);border-color:var(--premium-ink);">
+      <div class="wf-ico" aria-hidden="true">🔒</div>
+      <div class="grow"><strong>價金信託保護</strong><p class="tiny muted" style="margin:4px 0 0;max-width:54ch;">款項暫存第三方託管帳戶，完成解說並確認後才撥款，杜絕教學不實與惡意欠費。</p></div>
+      <a class="wf-btn ghost sm" data-nav="teacher">看師資戰力榜 →</a>
+    </div>
+
+    <!-- how it works -->
+    <h2 class="wf-h2 mt-24">媒合流程</h2>
+    <ol class="row gap-12 mt-12 wrap" style="list-style:none;padding:0;margin:0;" data-a11y="流程步驟：以有序清單呈現，每步有文字標題，連接箭頭為裝飾（aria-hidden），不影響理解">
+      <li class="wf-card grow center-x"><div class="wf-ico" style="margin:0 auto;" aria-hidden="true">1</div><strong class="tiny" style="display:block;margin-top:6px;">輸入需求</strong></li>
+      <li class="wf-card grow center-x"><div class="wf-ico" style="margin:0 auto;" aria-hidden="true">2</div><strong class="tiny" style="display:block;margin-top:6px;">系統篩選</strong></li>
+      <li class="wf-card grow center-x"><div class="wf-ico" style="margin:0 auto;" aria-hidden="true">3</div><strong class="tiny" style="display:block;margin-top:6px;">推薦前三名</strong></li>
+      <li class="wf-card grow center-x"><div class="wf-ico" style="margin:0 auto;" aria-hidden="true">4</div><strong class="tiny" style="display:block;margin-top:6px;">付款託管</strong></li>
+      <li class="wf-card grow center-x"><div class="wf-ico" style="margin:0 auto;" aria-hidden="true">5</div><strong class="tiny" style="display:block;margin-top:6px;">確認撥款</strong></li>
+    </ol>
+  </div>
+
+  <nav class="tabbar" aria-label="底部導覽">
+    <a class="tab" data-nav="home"><span class="gl" aria-hidden="true">🏠</span>首頁</a>
+    <a class="tab" data-nav="quiz"><span class="gl" aria-hidden="true">✏️</span>測驗</a>
+    <a class="tab" data-nav="tutor"><span class="gl" aria-hidden="true">⚡</span>家教</a>
+    <a class="tab" data-nav="social"><span class="gl" aria-hidden="true">⚔️</span>社群</a>
+    <a class="tab" data-nav="cart"><span class="gl" aria-hidden="true">🛒</span>購物車</a>
+  </nav>
+</div>

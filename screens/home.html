@@ -1,0 +1,127 @@
+<div class="screen">
+
+  <div class="appbar">
+    <button class="hamburger" aria-label="開啟主選單" data-a11y="漢堡選單：行動裝置的主選單入口，44px 觸控目標、aria-label 提供無視覺標籤的報讀名稱">☰</button>
+    <a class="logo" data-nav="home" aria-label="題庫測驗網 首頁"><span class="mark" aria-hidden="true">題</span>題庫測驗網</a>
+    <nav class="nav-links" aria-label="主選單">
+      <a data-nav="quiz" class="active">測驗</a>
+      <a data-nav="ai-explain">AI詳解</a>
+      <a data-nav="tutor">家教</a>
+      <a data-nav="courses">課程</a>
+      <a data-nav="marketplace">商城</a>
+      <a data-nav="social">社群</a>
+    </nav>
+    <label class="search" data-a11y="全站搜尋：有可見圖示 + placeholder，關聯 <label>，可鍵盤聚焦並送出"><span aria-hidden="true">🔍</span> 搜尋試卷、題目、老師…</label>
+    <div class="acct">
+      <span class="wf-pill tag-gold hide-mobile" data-a11y="代幣餘額：以文字＋圖示雙重編碼，不單靠顏色傳達資訊">◎ 1,250</span>
+      <div class="wf-img avatar sm" role="img" aria-label="會員頭像"></div>
+    </div>
+  </div>
+
+  <div class="pg-pad">
+
+    <!-- HERO -->
+    <section class="wf-card" style="background:var(--tint-brand);border-color:var(--brand-ink);">
+      <div class="row between center rwd-stack gap-24">
+        <div class="grow">
+          <span class="wf-eyebrow">AI 驅動的學習生態圈</span>
+          <h1 class="wf-h1" style="margin-top:6px;">錯在這裡，贏在考場</h1>
+          <p class="muted" style="max-width:46ch;margin:4px 0 0;">海量考古題 × AI 最佳詳解 × 名師即時家教。一鍵找到「下一題該做什麼」。</p>
+          <div class="row wrap gap-8 mt-16">
+            <a class="wf-btn primary" data-nav="quiz" data-a11y="主要行動：文字對比 ≥ 4.5:1、可見焦點環、Enter/Space 皆可觸發">開始免費刷題 →</a>
+            <a class="wf-btn ai" data-nav="ai-explain">看 AI 詳解</a>
+          </div>
+        </div>
+        <div class="wf-img grow" style="min-height:170px;max-width:340px;" role="img" aria-label="情境插圖：學生在手機上練習題目">主視覺 / 插圖</div>
+      </div>
+    </section>
+
+    <!-- QUICK TOOLS -->
+    <h2 class="wf-h2 mt-24">智慧學習工具</h2>
+    <div class="wf-grid g4">
+      <a class="wf-card" data-nav="ai-explain"><div class="wf-ico" aria-hidden="true">🤖</div><h3 class="wf-h3 mt-8">AI 最佳詳解</h3><span class="wf-line w-90"></span><span class="wf-line w-60"></span></a>
+      <a class="wf-card" data-nav="ai-explain"><div class="wf-ico" aria-hidden="true">🎯</div><h3 class="wf-h3 mt-8">錯題弱點分析</h3><span class="wf-line w-90"></span><span class="wf-line w-50"></span></a>
+      <a class="wf-card" data-nav="tutor"><div class="wf-ico" aria-hidden="true">⚡</div><h3 class="wf-h3 mt-8">即時家教媒合</h3><span class="wf-line w-90"></span><span class="wf-line w-65"></span></a>
+      <a class="wf-card" data-nav="social"><div class="wf-ico" aria-hidden="true">⚔️</div><h3 class="wf-h3 mt-8">解題對戰 PK</h3><span class="wf-line w-90"></span><span class="wf-line w-55"></span></a>
+    </div>
+
+    <!-- FEATURED CREATORS -->
+    <div class="row between center mt-24">
+      <h2 class="wf-h2" style="margin:0;">熱門詳解創作者</h2>
+      <a class="wf-btn ghost sm" data-nav="teacher">看戰力榜 →</a>
+    </div>
+    <div class="wf-grid g3 mt-12">
+      <div class="wf-card row gap-16 center">
+        <div class="wf-img avatar md" role="img" aria-label="創作者頭像"></div>
+        <div class="grow">
+          <h3 class="wf-h3">王老師 · 民法</h3>
+          <span class="wf-chip tag-brand">藍勾認證</span>
+          <span class="wf-line w-90 mt-8"></span><span class="wf-line w-60"></span>
+        </div>
+      </div>
+      <div class="wf-card row gap-16 center">
+        <div class="wf-img avatar md" role="img" aria-label="創作者頭像"></div>
+        <div class="grow">
+          <h3 class="wf-h3">Amy · 多益英文</h3>
+          <span class="wf-chip tag-premium">完課率 96%</span>
+          <span class="wf-line w-85 mt-8"></span><span class="wf-line w-55"></span>
+        </div>
+      </div>
+      <div class="wf-card row gap-16 center hide-mobile">
+        <div class="wf-img avatar md" role="img" aria-label="創作者頭像"></div>
+        <div class="grow">
+          <h3 class="wf-h3">張榜首 · 國文</h3>
+          <span class="wf-chip tag-gold">★ 4.9</span>
+          <span class="wf-line w-90 mt-8"></span><span class="wf-line w-50"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SUCCESS STORIES -->
+    <h2 class="wf-h2 mt-24">上榜心得</h2>
+    <div class="wf-grid g3 mt-12">
+      <blockquote class="wf-card" style="margin:0;">
+        <span class="wf-chip tag-premium">2025 · 醫事放射師</span>
+        <p class="mt-8" style="margin:0;">「錯題分析幫我抓出統計學弱點，考前 30 天救援模式直接讓我衝上榜。」</p>
+        <div class="row center gap-8 mt-12"><div class="wf-img avatar sm" role="img" aria-label="考生頭像"></div><span class="tiny muted">摩友 · 小綠</span></div>
+      </blockquote>
+      <blockquote class="wf-card" style="margin:0;">
+        <span class="wf-chip tag-brand">2025 · 社會工作師</span>
+        <p class="mt-8" style="margin:0;">「申論題 AI 預評分超有用，知道結構哪裡缺分。」</p>
+        <div class="row center gap-8 mt-12"><div class="wf-img avatar sm" role="img" aria-label="考生頭像"></div><span class="tiny muted">摩友 · 阿宏</span></div>
+      </blockquote>
+      <blockquote class="wf-card hide-mobile" style="margin:0;">
+        <span class="wf-chip tag-gold">2025 · 高考會計</span>
+        <p class="mt-8" style="margin:0;">「微課程只買 IS-LM 那一段，省錢又精準。」</p>
+        <div class="row center gap-8 mt-12"><div class="wf-img avatar sm" role="img" aria-label="考生頭像"></div><span class="tiny muted">摩友 · Ken</span></div>
+      </blockquote>
+    </div>
+
+    <!-- CTA strip -->
+    <section class="wf-card mt-24 center-x" style="background:var(--tint-premium);border-color:var(--premium-ink);">
+      <h2 class="wf-h2" style="margin:0;">準備好把弱點變強項了嗎？</h2>
+      <p class="muted" style="margin:6px 0 14px;">免費開始，需要時再升級 Premium。</p>
+      <div class="row gap-8" style="justify-content:center;flex-wrap:wrap;">
+        <a class="wf-btn premium" data-nav="pricing">看付費方案</a>
+        <a class="wf-btn ghost" data-nav="quiz">先免費試做</a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <hr class="wf-hr">
+    <footer class="row between wrap gap-16" style="padding-bottom:8px;">
+      <div class="grow"><strong>題庫測驗網</strong><p class="tiny muted" style="margin:6px 0 0;max-width:32ch;">AI 驅動的考試題庫與知識變現平台。</p></div>
+      <div class="tiny muted"><div class="wf-line w-80" style="width:90px;"></div><div class="wf-line w-60" style="width:70px;"></div><div class="wf-line w-70" style="width:80px;"></div></div>
+      <div class="tiny muted"><div class="wf-line" style="width:90px;"></div><div class="wf-line" style="width:70px;"></div></div>
+      <div class="col gap-8"><div class="wf-img" style="width:120px;height:38px;">App Store</div><div class="wf-img" style="width:120px;height:38px;">Google Play</div></div>
+    </footer>
+  </div>
+
+  <nav class="tabbar" aria-label="底部導覽">
+    <a class="tab active" data-nav="home"><span class="gl" aria-hidden="true">🏠</span>首頁</a>
+    <a class="tab" data-nav="quiz"><span class="gl" aria-hidden="true">✏️</span>測驗</a>
+    <a class="tab" data-nav="ai-explain"><span class="gl" aria-hidden="true">🤖</span>AI</a>
+    <a class="tab" data-nav="social"><span class="gl" aria-hidden="true">⚔️</span>社群</a>
+    <a class="tab" data-nav="cart"><span class="gl" aria-hidden="true">🛒</span>購物車</a>
+  </nav>
+</div>
